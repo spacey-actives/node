@@ -81,6 +81,13 @@ Supported clients:
 
 ## Configuration
 
+## Local Development Setup
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/spacey-actives/node.git
+   cd node
+
 ### Required Settings
 
 - L1 Configuration:
